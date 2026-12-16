@@ -29,8 +29,8 @@ def load_data():
 
 
 def train_model(X_train, y_train):
-    # Best configuration from 1c: rf-exp-3 (n_estimators=50, max_depth=2, random_state=42)
-    clf = RandomForestClassifier(n_estimators=50, max_depth=2, random_state=42)
+    # Best configuration from 1c: rf-exp-3 (n_estimators=50, max_depth=10, random_state=42)
+    clf = RandomForestClassifier(n_estimators=50, max_depth=10, random_state=42)
     clf.fit(X_train, y_train)
     return clf
 
